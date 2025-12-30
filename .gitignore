@@ -1,0 +1,30 @@
+# Python
+__pycache__/
+*.pyc
+
+# Virtual environment
+venv/
+.env/
+
+# ML models & datasets (VERY IMPORTANT)
+*.h5
+*.pt
+*.pkl
+*.onnx
+data/
+dataset/
+datasets/
+images/
+models/
+weights/
+
+# IDE & cache
+.idea/
+.vscode/
+
+# Logs
+*.log
+
+# OS
+.DS_Store
+Thumbs.db
